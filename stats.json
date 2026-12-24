@@ -1,12 +1,12 @@
 {
   "login": "samrat2825",
-  "updatedAt": "2026-12-23",
-  "commitsAllTime": 8011,
-  "commitsAllTimeLabel": "8,011",
-  "contributionsLastYear": 2540,
-  "contributionsLastYearLabel": "2,540",
-  "commitsLastYear": 2538,
-  "publicRepos": 60,
+  "updatedAt": "2026-12-24",
+  "commitsAllTime": 8039,
+  "commitsAllTimeLabel": "8,039",
+  "contributionsLastYear": 2569,
+  "contributionsLastYearLabel": "2,569",
+  "commitsLastYear": 2566,
+  "publicRepos": 61,
   "years": [
     {
       "year": 2018,
@@ -50,8 +50,8 @@
     },
     {
       "year": 2026,
-      "commits": 2402,
-      "all": 2404
+      "commits": 2430,
+      "all": 2433
     }
   ]
 }
